@@ -783,13 +783,34 @@
         }
 
         function resolveAccessFromUrl() {
-            const vista = getRequestedVista();
+            const params = new URLSearchParams(window.location.search);
+            let vista = (params.get("vista") || params.get("modo") || "").toLowerCase();
+            let adminParam = params.get("admin") || "";
+
+            // Si la URL usa hash (ej. #vista=cliente o #admin=ferresa2026) también lo lee
+            if (window.location.hash) {
+                const cleanHash = window.location.hash.replace(/^#/, "");
+                const hashParams = new URLSearchParams(cleanHash);
+                if (!vista) {
+                    vista = (hashParams.get("vista") || hashParams.get("modo") || "").toLowerCase();
+                }
+                if (!adminParam) {
+                    adminParam = hashParams.get("admin") || "";
+                }
+            }
+
             if (vista === "cliente") {
                 isAdminViewAllowed = false;
+                applyAccessRules();
+                switchMode("buyer");
+            } else if (adminParam && adminParam === storeSettings.adminCode) {
+                isAdminViewAllowed = true;
+                applyAccessRules();
+                switchMode("admin");
             } else {
                 isAdminViewAllowed = true;
+                applyAccessRules();
             }
-            applyAccessRules();
         }
 
         function applyAccessRules() {
@@ -798,7 +819,7 @@
                 adminTab.classList.remove("hidden");
             } else {
                 adminTab.classList.add("hidden");
-                switchMode("buyer");
+                adminTab.style.display = "none";
             }
         }
 
@@ -825,6 +846,9 @@
                 buyerSection.classList.remove("hidden");
                 tabBuyer.className = "flex-1 md:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-[#16202A] shadow-sm";
                 tabAdmin.className = "flex-1 md:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 hover:text-[#16202A]";
+                if (!isAdminViewAllowed) {
+                    tabAdmin.classList.add("hidden");
+                }
                 renderCatalog();
                 renderQuoteSummary();
             }
