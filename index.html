@@ -1689,13 +1689,13 @@
                     outCtx.fillRect(0, 0, outCanvas.width, outCanvas.height);
 
                     if (maxX > minX && maxY > minY) {
-                        const pad = 14;
+                        const pad = 22;
                         const sx = Math.max(0, minX - pad);
                         const sy = Math.max(0, minY - pad);
                         const sw = Math.min(width - sx, (maxX - minX) + pad * 2);
                         const sh = Math.min(height - sy, (maxY - minY) + pad * 2);
 
-                        const margin = 36;
+                        const margin = 56;
                         const scale = Math.min(
                             (outCanvas.width - margin * 2) / sw,
                             (outCanvas.height - margin * 2) / sh
