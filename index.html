@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferresa Comercial | Catálogo de materiales eléctricos</title>
+    <title>Ferresa Comercial | Liquidación de Materiales Eléctricos</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -36,48 +36,270 @@
             background: #7B8A9B;
         }
     </style>
+<style>
 
-    <style id="ferresa-premium-redesign">
-      :root{--fc-navy:#10243b;--fc-blue:#173d60;--fc-gold:#d7a94b;--fc-ink:#17283b;--fc-muted:#64748b;--fc-line:#e5eaf0;--fc-paper:#f3f6f9}
-      body{font-family:'Inter',sans-serif!important;background:var(--fc-paper)!important;background-image:linear-gradient(135deg,rgba(16,36,59,.025) 25%,transparent 25%),linear-gradient(225deg,rgba(16,36,59,.025) 25%,transparent 25%)!important;background-size:32px 32px!important;color:var(--fc-ink)!important}
-      header{background:rgba(255,255,255,.94)!important;border-bottom:1px solid #e7edf3!important;box-shadow:0 8px 28px rgba(16,36,59,.06)!important}
-      header>div{max-width:1440px!important;padding-top:17px!important;padding-bottom:17px!important}
-      header h1{font-size:21px!important;letter-spacing:-.7px!important}
-      header .rounded-2xl.bg-gradient-to-br{background:linear-gradient(145deg,#10243b,#244d70)!important;border-radius:15px!important;box-shadow:0 8px 18px rgba(16,36,59,.2)!important}
-      #tab-buyer,#tab-admin{border-radius:11px!important;padding:11px 18px!important;font-size:12px!important;letter-spacing:.01em}
-      main{max-width:1440px!important;padding-top:34px!important;padding-bottom:60px!important}
-      #buyer-section{gap:28px!important}
-      .fc-hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 20%,rgba(215,169,75,.23),transparent 27%),linear-gradient(118deg,#10243b 0%,#173d60 62%,#245477 100%)!important;border:1px solid rgba(255,255,255,.12)!important;min-height:245px}
-      .fc-hero:after{content:'FC';position:absolute;right:7%;bottom:-75px;font-size:260px;line-height:1;font-weight:800;letter-spacing:-25px;color:rgba(255,255,255,.035);pointer-events:none}
-      .fc-hero>div{position:relative;z-index:1}
-      .fc-hero-title{max-width:700px!important;letter-spacing:-1.8px!important}
-      .fc-hero .grid>div{min-width:92px;background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:17px!important;padding:17px 14px!important;backdrop-filter:blur(8px)}
-      #buyer-section .grid.grid-cols-1.lg\:grid-cols-12{gap:25px!important}
-      #buyer-section .bg-white{border-color:var(--fc-line)!important;box-shadow:0 10px 30px rgba(16,36,59,.055)!important;border-radius:20px!important}
-      #search-input,#sort-select,#customer-name,#customer-note{background:#f7f9fb!important;border-color:#e3e9ef!important;border-radius:12px!important;min-height:44px}
-      #search-input:focus,#sort-select:focus,#customer-name:focus,#customer-note:focus{border-color:#d7a94b!important;box-shadow:0 0 0 3px rgba(215,169,75,.14)!important}
-      #category-pills button{border-radius:999px!important;padding:9px 15px!important;font-weight:700!important}
-      #catalog-grid{gap:20px!important}
-      #catalog-grid article{border:1px solid #e3e9ef!important;border-radius:20px!important;box-shadow:0 7px 22px rgba(16,36,59,.055)!important;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important}
-      #catalog-grid article:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(16,36,59,.12)!important;border-color:#cbd7e3!important}
-      #catalog-grid article>div:first-child>div:first-child{height:205px!important;background:#f0f4f7!important;border-bottom:1px solid #e8edf2!important}
-      #catalog-grid article img{transition:transform .35s ease!important}
-      #catalog-grid article:hover img{transform:scale(1.035)}
-      #catalog-grid article h4{font-size:15px!important;line-height:1.35!important;min-height:40px}
-      #catalog-grid article .p-4{padding:18px!important}
-      #catalog-grid article .text-base.font-extrabold{font-size:19px!important;color:#10243b!important}
-      #catalog-grid article>div:last-child{padding:14px 18px 18px!important;background:#fbfcfd}
-      #catalog-grid article button{border-radius:11px!important}
-      #buyer-section aside{top:105px!important;padding:23px!important;border-radius:22px!important}
-      #buyer-section aside h3{font-size:18px!important;letter-spacing:-.4px}
-      #buyer-section aside button[onclick="sendOrderWhatsApp()"]{background:linear-gradient(105deg,#16834c,#0f9b5a)!important;border-radius:13px!important;min-height:50px;box-shadow:0 8px 18px rgba(22,131,76,.18)!important}
-      #buyer-section aside button[onclick="copyOrderText()"]{border-radius:12px!important}
-      #admin-section .bg-white{border-radius:20px!important;border-color:var(--fc-line)!important;box-shadow:0 8px 26px rgba(16,36,59,.05)!important}
-      #admin-section input,#admin-section select,#admin-section textarea{border-radius:11px!important}
-      button{transition:all .18s ease}
-      @media(max-width:768px){main{padding-top:18px!important}.fc-hero{padding:25px!important;border-radius:22px!important}.fc-hero-title{font-size:31px!important;letter-spacing:-1px!important}.fc-hero:after{font-size:170px;right:0;bottom:-40px}#buyer-section aside{position:static!important}}
+    /* ==========================================================
+       FERRESA COMERCIAL · CAPA VISUAL PREMIUM
+       Rediseño de interfaz sin modificar la lógica del simulador
+       ========================================================== */
+    :root {
+        --fc-ink: #102b45;
+        --fc-ink-2: #193d5d;
+        --fc-gold: #d99a24;
+        --fc-gold-soft: #fff4dc;
+        --fc-paper: #f4f6f8;
+        --fc-line: #e3e9ef;
+        --fc-muted: #64748b;
+        --fc-green: #16835d;
+        --fc-shadow: 0 12px 34px rgba(16, 43, 69, .07);
+        --fc-shadow-hover: 0 18px 42px rgba(16, 43, 69, .13);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+        background: var(--fc-paper) !important;
+        background-image:
+            radial-gradient(circle at 1px 1px, rgba(16,43,69,.045) 1px, transparent 0) !important;
+        background-size: 22px 22px !important;
+        color: var(--fc-ink) !important;
+        letter-spacing: -.012em;
+    }
+
+    header {
+        background: rgba(255,255,255,.92) !important;
+        border-color: rgba(215,225,234,.9) !important;
+        box-shadow: 0 5px 24px rgba(16,43,69,.055) !important;
+        backdrop-filter: blur(16px);
+    }
+    header > div { padding-top: 14px !important; padding-bottom: 14px !important; }
+    header h1 { letter-spacing: -.045em !important; }
+    header .w-11.h-11 {
+        border-radius: 15px !important;
+        box-shadow: 0 8px 18px rgba(16,43,69,.2) !important;
+    }
+    header .rounded-full.bg-amber-100 {
+        background: var(--fc-gold-soft) !important;
+        color: #87570c !important;
+        border-color: #f1d69c !important;
+    }
+    #tab-buyer, #tab-admin {
+        min-height: 42px;
+        border-radius: 11px !important;
+        letter-spacing: -.01em;
+    }
+    header .flex.p-1.bg-\[\#F1EFE9\] {
+        background: #edf1f5 !important;
+        border-color: #e1e7ed !important;
+        border-radius: 14px !important;
+    }
+    #tab-buyer.bg-\[\#0F2942\], #tab-admin.bg-white {
+        background: var(--fc-ink) !important;
+        color: #fff !important;
+        box-shadow: 0 4px 12px rgba(16,43,69,.18) !important;
+    }
+
+    main { padding-top: 30px !important; padding-bottom: 48px !important; }
+    #buyer-section, #admin-section { gap: 24px !important; }
+
+    /* Hero de catálogo */
+    #buyer-section > div:first-child {
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+        border: 1px solid rgba(255,255,255,.12) !important;
+        border-radius: 26px !important;
+        padding: clamp(24px, 4vw, 38px) !important;
+        background:
+            radial-gradient(circle at 86% 10%, rgba(217,154,36,.22), transparent 28%),
+            linear-gradient(118deg, #0d263e 0%, #153a5b 58%, #205078 100%) !important;
+        box-shadow: 0 18px 42px rgba(16,43,69,.18) !important;
+    }
+    #buyer-section > div:first-child:after {
+        content: "";
+        position: absolute;
+        width: 260px; height: 260px;
+        right: -95px; bottom: -165px;
+        border: 1px solid rgba(255,255,255,.13);
+        border-radius: 50%;
+        box-shadow: 0 0 0 28px rgba(255,255,255,.025), 0 0 0 58px rgba(255,255,255,.02);
+        z-index: -1;
+        pointer-events: none;
+    }
+    #buyer-section h2 { letter-spacing: -.045em !important; max-width: 680px; }
+    #buyer-section > div:first-child p { max-width: 620px; }
+    #buyer-section > div:first-child .grid > div {
+        min-width: 88px;
+        background: rgba(255,255,255,.085) !important;
+        border: 1px solid rgba(255,255,255,.15) !important;
+        border-radius: 16px !important;
+        padding: 14px 12px !important;
+    }
+    #buyer-section > div:first-child .grid p:first-child { font-size: 23px !important; }
+
+    /* Superficies y paneles */
+    #buyer-section .bg-white,
+    #admin-section .bg-white {
+        border-color: var(--fc-line) !important;
+        box-shadow: var(--fc-shadow) !important;
+    }
+    #buyer-section .rounded-2xl,
+    #admin-section .rounded-2xl { border-radius: 18px !important; }
+    #buyer-section .rounded-3xl,
+    #admin-section .rounded-3xl { border-radius: 24px !important; }
+
+    /* Búsqueda y controles */
+    input:not([type="file"]), select, textarea {
+        border-color: #dce4ec !important;
+        color: var(--fc-ink) !important;
+        border-radius: 11px !important;
+        transition: border-color .18s ease, box-shadow .18s ease, background .18s ease !important;
+    }
+    input:not([type="file"]):focus, select:focus, textarea:focus {
+        border-color: #d49a31 !important;
+        box-shadow: 0 0 0 3px rgba(217,154,36,.14) !important;
+        outline: none !important;
+    }
+    #search-input { min-height: 44px; padding-left: 42px !important; }
+    #sort-select { min-height: 44px; }
+    #category-pills button {
+        border-radius: 999px !important;
+        padding: 8px 14px !important;
+        font-size: 11px !important;
+        transition: all .18s ease !important;
+    }
+    #category-pills button:hover { transform: translateY(-1px); }
+
+    /* Tarjetas de producto */
+    #catalog-grid { gap: 18px !important; }
+    #catalog-grid article {
+        border-radius: 20px !important;
+        border-color: #e2e8ef !important;
+        box-shadow: 0 7px 22px rgba(16,43,69,.055) !important;
+        transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease !important;
+    }
+    #catalog-grid article:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--fc-shadow-hover) !important;
+        border-color: #cbd7e2 !important;
+    }
+    #catalog-grid article > div:first-child > div:first-child {
+        height: 190px !important;
+        background: linear-gradient(145deg, #f4f6f8, #e9eef3) !important;
+        border-color: #edf1f5 !important;
+    }
+    #catalog-grid article img {
+        padding: 12px;
+        object-fit: contain !important;
+        mix-blend-mode: multiply;
+        transition: transform .3s ease;
+    }
+    #catalog-grid article:hover img { transform: scale(1.035); }
+    #catalog-grid article h4 {
+        color: var(--fc-ink) !important;
+        font-size: 14px !important;
+        line-height: 1.45 !important;
+        min-height: 40px;
+    }
+    #catalog-grid article .p-4 { padding: 17px !important; }
+    #catalog-grid article .text-base.font-extrabold { font-size: 18px !important; letter-spacing: -.035em; }
+    #catalog-grid article .bg-amber-50 {
+        background: var(--fc-gold-soft) !important;
+        border-color: #f2dfb8 !important;
+    }
+    #catalog-grid article button {
+        min-height: 38px;
+        border-radius: 11px !important;
+        transition: transform .16s ease, filter .16s ease, background .16s ease !important;
+    }
+    #catalog-grid article button:hover { filter: brightness(.97); }
+    #catalog-grid article button:active { transform: scale(.97); }
+
+    /* Resumen de pedido */
+    #buyer-section aside {
+        border-radius: 20px !important;
+        padding: 22px !important;
+        box-shadow: 0 12px 32px rgba(16,43,69,.09) !important;
+    }
+    #buyer-section aside h3 { letter-spacing: -.025em; }
+    #quote-items-list > div:not(.text-center) {
+        border-radius: 12px !important;
+        background: #f6f8fa !important;
+        border-color: #e7edf2 !important;
+    }
+    #quote-total { color: var(--fc-green) !important; letter-spacing: -.035em; }
+    #buyer-section aside button[onclick="sendOrderWhatsApp()"] {
+        min-height: 49px;
+        border-radius: 13px !important;
+        background: linear-gradient(135deg, #159565, #08764f) !important;
+        box-shadow: 0 7px 16px rgba(8,118,79,.2) !important;
+        letter-spacing: -.01em;
+        transition: transform .18s ease, box-shadow .18s ease !important;
+    }
+    #buyer-section aside button[onclick="sendOrderWhatsApp()"]:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(8,118,79,.25) !important;
+    }
+
+    /* Administración */
+    #admin-section > div:first-child { padding: 24px !important; }
+    #admin-section h2, #admin-section h3 { letter-spacing: -.03em; }
+    #admin-section button, #admin-section label.cursor-pointer {
+        border-radius: 11px !important;
+        transition: transform .16s ease, filter .16s ease !important;
+    }
+    #admin-section button:hover { filter: brightness(.97); }
+    #admin-section button:active { transform: scale(.985); }
+    #product-form { scroll-margin-top: 100px; }
+    #product-form > button[type="submit"] {
+        min-height: 48px;
+        background: linear-gradient(135deg, #102b45, #1d496d) !important;
+        border-radius: 12px !important;
+        box-shadow: 0 7px 16px rgba(16,43,69,.16) !important;
+    }
+    #admin-inventory-tbody tr:hover { background: #f6f8fa !important; }
+    #admin-section table th { white-space: nowrap; }
+    #admin-section table td { vertical-align: middle; }
+
+    /* Avisos y microinteracciones */
+    #toast-box {
+        border-radius: 14px !important;
+        box-shadow: 0 16px 38px rgba(10,27,43,.22) !important;
+        backdrop-filter: blur(12px);
+    }
+    button:focus-visible, label:focus-within {
+        outline: 3px solid rgba(217,154,36,.35);
+        outline-offset: 2px;
+    }
+    .fade-in { animation: fcEnter .32s cubic-bezier(.2,.75,.25,1); }
+    @keyframes fcEnter {
+        from { opacity: 0; transform: translateY(9px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (min-width: 1024px) {
+        #buyer-section aside { top: 94px !important; }
+    }
+    @media (max-width: 767px) {
+        main { padding-top: 18px !important; padding-bottom: 28px !important; }
+        header > div { gap: 12px !important; }
+        #buyer-section > div:first-child { border-radius: 20px !important; }
+        #buyer-section > div:first-child .grid > div { min-width: 0; padding: 10px 7px !important; }
+        #buyer-section > div:first-child .grid p:first-child { font-size: 19px !important; }
+        #catalog-grid { gap: 13px !important; }
+        #catalog-grid article > div:first-child > div:first-child { height: 170px !important; }
+        #buyer-section aside { padding: 18px !important; }
+        #admin-section > div:first-child { padding: 18px !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            scroll-behavior: auto !important;
+            animation-duration: .01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: .01ms !important;
+        }
+    }
+
     </style>
-
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -93,7 +315,7 @@
                     <div class="flex items-center gap-2 flex-wrap">
                         <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-[#0F2942]">Ferresa Comercial</h1>
                         <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200">
-                            Catálogo de productos
+                            Liquidación Eléctrica
                         </span>
                     </div>
                     <p class="text-xs text-slate-500 truncate">Precios por unidad o por lote cerrado • Entrega y coordinación directa</p>
@@ -113,7 +335,7 @@
                     id="tab-buyer"
                     onclick="switchMode('buyer')"
                     class="flex-1 md:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-[#0F2942] text-white shadow-sm">
-                    Ver catálogo
+                    Catálogo de Liquidación
                 </button>
                 <button
                     type="button"
@@ -133,18 +355,18 @@
         <!-- VISTA DE CLIENTE: CATÁLOGO Y PANEL DE PEDIDO                          -->
         <!-- ===================================================================== -->
         <section id="buyer-section" class="fade-in space-y-6">
-            <!-- Presentación comercial de Ferresa -->
-            <div class="fc-hero text-white rounded-[30px] p-7 sm:p-10 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-7">
+            <!-- Franja informativa de liquidación -->
+            <div class="bg-gradient-to-r from-[#0F2942] via-[#153656] to-[#1E4368] text-white rounded-3xl p-5 sm:p-7 shadow-md border border-[#1E4368] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
                 <div class="space-y-1.5 max-w-2xl">
-                    <span class="fc-eyebrow inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.18em] text-amber-300 bg-white/10 px-3 py-2 rounded-full">
+                    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300 bg-white/10 px-3 py-1 rounded-full">
                         <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-                        FERRESA COMERCIAL · CONCEPCIÓN
+                        Stock real de liquidación
                     </span>
-                    <h2 class="fc-hero-title text-3xl sm:text-4xl lg:text-[46px] font-extrabold leading-[1.08] tracking-tight">
-                        Encontrá los materiales eléctricos que necesitás.
+                    <h2 class="text-xl sm:text-2xl font-extrabold leading-tight tracking-tight">
+                        Materiales Eléctricos por Unidad o por Lote Completo
                     </h2>
-                    <p class="text-sm sm:text-base text-slate-200/90 leading-relaxed max-w-xl">
-                        Explorá nuestro catálogo, consultá precios por unidad o por lote y prepará tu pedido de forma rápida y sencilla.
+                    <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed">
+                        Elige la cantidad que necesites o aprovecha el precio especial de lote en los artículos disponibles y envía tu pedido directo por WhatsApp.
                     </p>
                 </div>
 
@@ -204,8 +426,8 @@
                 <aside class="lg:col-span-4 bg-white rounded-2xl border border-[#E5E1D6] shadow-sm p-5 lg:sticky lg:top-20 space-y-4">
                     <div class="flex items-center justify-between border-b border-[#F1EFE9] pb-3">
                         <div>
-                            <h3 class="font-extrabold text-[#0F2942] text-base">Resumen de tu pedido</h3>
-                            <p class="text-xs text-slate-500">Tus productos seleccionados</p>
+                            <h3 class="font-extrabold text-[#0F2942] text-base">Tu Pedido</h3>
+                            <p class="text-xs text-slate-500">Revisa cantidades y confirma</p>
                         </div>
                         <button
                             type="button"
@@ -260,7 +482,7 @@
                             type="button"
                             onclick="sendOrderWhatsApp()"
                             class="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-extrabold text-sm rounded-xl shadow-sm transition flex items-center justify-center gap-2">
-                            <span>Enviar pedido por WhatsApp</span>
+                            <span>Confirmar pedido</span>
                         </button>
                         <button
                             type="button"
@@ -399,7 +621,7 @@
                     <div class="bg-white rounded-2xl border border-[#E6E2D8] shadow-sm p-5 space-y-3">
                         <div>
                             <h3 class="font-extrabold text-[#16202A] text-base">Agregar Nueva Categoría</h3>
-                            <p class="text-xs text-slate-500">Crea rubros nuevos para organizar tu inventario.</p>
+                            <p class="text-xs text-slate-500">Crea rubros nuevos para organizar tu inventario de liquidación.</p>
                         </div>
 
                         <div class="flex gap-2">
@@ -649,7 +871,7 @@
                 sku: "ESP-24W-E27",
                 name: "Foco Espiral 24W E27 Luz Fría (6500K)",
                 category: "Focos Espiral",
-                specs: "220V • Rosca E27 • Alta eficiencia • Presentación: caja de 12",
+                specs: "220V • Rosca E27 • Alta eficiencia • Liquidación por caja de 12",
                 stock: 48,
                 unitPrice: 18500,
                 lotQty: 12,
